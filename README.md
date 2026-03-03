@@ -2,7 +2,7 @@
 
 [English](./README.md) | [中文](./README.zh-CN.md)
 
-A powerful desktop application designed to enhance OpenClaw's capabilities by providing quick multi-agent mode activation and comprehensive repair and recovery tools.
+Botdeck desktop application designed to enhance OpenClaw's capabilities by providing quick multi-agent mode activation and comprehensive repair and recovery tools.
 
 ## Features
 
